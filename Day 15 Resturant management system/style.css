@@ -1,0 +1,32 @@
+body{
+    
+    background-size:contain;
+    background-repeat: initial;
+    /* background: transparent; */
+    backdrop-filter: blur(2px);
+    /* height: 750px; */
+    /* backdrop-filter: blur(15px); */
+}
+#wel{
+    margin: auto;
+    text-align: center;
+    /* border: 1px solid red; */
+    width: 30%;
+    height: auto;
+    font-size: 40px;
+    margin-top: 20px;
+    color: rgb(0, 4, 10);
+    background-color: rgb(224, 225, 209);
+    box-shadow: rgba(238, 238, 241, 0.2) 0px 7px 29px 0px;;
+}
+
+#container{
+    margin: auto;
+    height: 150px;
+    width: 350px;
+    border: 1px solid red;
+    text-align: center;
+}
+#entryform{
+      font-size: 20px;
+}
